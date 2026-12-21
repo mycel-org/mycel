@@ -333,7 +333,7 @@ jobs:
           persist-credentials: false
       # cargo-deny reads the dependency graph with this toolchain's cargo.
       - run: rustup toolchain install --no-self-update
-      - uses: taiki-e/install-action@ba5e746c23a7afe3397118297613968c6e2d46e6 # v2.90.16
+      - uses: taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02 # v2.91.1
         with:
           tool: cargo-deny@0.20.2
       # Advisories, licences, bans and sources (deny.toml).
@@ -469,7 +469,7 @@ jobs:
         with:
           persist-credentials: false
       # The checked-in gradle-wrapper.jar must be an official Gradle build.
-      - uses: gradle/actions/wrapper-validation@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+      - uses: gradle/actions/wrapper-validation@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
 
   result:
     name: CI result
